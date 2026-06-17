@@ -54,6 +54,7 @@ into installation and the per-harness details.
 | [Overview](docs/01-overview.md) | What the toolbox is and how the marketplace model works. |
 | [Installation](docs/02-installation.md) | Add the catalog and install per harness: Claude Code, Copilot, Codex, Pi, Gemini, Cursor. |
 | [Plugins](docs/03-plugins.md) | The three listed plugins, installing by name, and updates. |
+| [Pi capabilities](docs/04-pi-capabilities.md) | What each plugin exposes when installed as a Pi package. |
 | [Cross-harness support](docs/05-cross-harness.md) | Matrix of marketplace commands and plugin manifests per harness. |
 | [Adding a plugin](docs/06-adding-a-plugin.md) | How to list a new plugin in the catalog. |
 
